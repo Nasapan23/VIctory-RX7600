@@ -1,3 +1,16 @@
+# VIctory RX 7600
+
+Our development fork of **Belobug/VIctory-Belobug-AMD**, targeting an RX 7600
+(8 GB), Ryzen 7 5800XT and 32 GiB RAM. Starting point: `a-publier@4eb6cfd`.
+The upstream history, license and credits are retained. Local FPS is unmeasured.
+
+See [our baseline and development plan](docs/rx7600-baseline.md).
+Use `scripts\rx7600.ps1 -Mode Build`, then its Check, Prepare and Play modes with
+`-Exe` pointing to your executable outside the repository. The ignored
+`Start-RX7600.ps1` supplies the development PC's local configuration.
+
+---
+
 # VIctory on an RX 7900 XTX
 
 A fork of [VIctory](https://github.com/Marvisak/VIctory), a compatibility layer
